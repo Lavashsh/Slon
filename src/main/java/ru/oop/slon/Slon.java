@@ -1,3 +1,5 @@
+package ru.oop.slon;
+
 public class Slon {
 
     private static final String GREETING = """
